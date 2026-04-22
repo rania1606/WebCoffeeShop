@@ -1,0 +1,337 @@
+.main-navbar {
+  background-color: lab(24.55% 10.82 8.5); /* coffee brown */
+}
+
+.banner {
+  height: 100vh;
+  background:
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url("https://www.freepik.com/free-photo/bar-concept_2079687.htm#fromView=search&page=1&position=3&uuid=7af079ef-8e97-4ab8-b666-1dc4fa7abc69&query=coffeshop");
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  align-items: center;
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.card-title {
+  color: a;
+  font-weight: 600;
+}
+
+.card h4 {
+  color: #C68E17;
+  font-weight: bold;
+}
+
+.banner-content {
+  text-align: center;
+}
+
+.main-color{
+  background-color: hsl(25, 34%, 33%); /* latte coffee */
+}
+
+.icon-service{
+  width:90px;
+  height:90px;
+  border:solid #f5f5dc 2px;
+  border-radius:50%;
+  color:#f5f5dc;
+}
+
+.hovered-card{
+  transition: transform 0.3s ease;
+}
+
+.hovered-card:hover {
+  transform: translateY(-10px);
+}
+
+.icon-service i {
+  color: #f5f5dc;
+  font-size: 40px;
+}
+.promo-hover{
+    transition: 0.3s;
+}
+.promo-hover:hover{
+    transform: scale(1.105);
+    transition: 0.3s;
+}
+.testimony {
+    background-color: hsl(25, 34%, 33%) !important;
+}
+
+.testimony-card {
+    background: rgba(255, 255, 255, 0.07) !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    border-radius: 16px;
+    padding: 28px;
+    transition: .3s;
+    height: 100%;
+}
+
+.testimony-card:hover {
+    transform: translateY(-6px);
+    background: rgba(255, 255, 255, 0.13);
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.testimony-card .quote-icon {
+    font-size: 2rem;
+    color: rgba(255, 255, 255, 0.3);
+    line-height: 1;
+    margin-bottom: 10px;
+}
+
+.testimony-card h5 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 4px;
+}
+
+.testimony-card .author {
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.55);
+    margin-bottom: 12px;
+}
+
+.testimony-card p {
+    font-size: 0.88rem;
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+.testimony-card .stars {
+    color: #FFC107;
+    font-size: 0.85rem;
+    margin-bottom: 12px;
+}
+
+.footer .social-icon:hover {
+    color: #f9e199;
+}
+
+.footer-main {
+    background-color: #ce6579; 
+}
+
+.list-unstyled {
+    padding-left: 0;
+    list-style: none;
+}
+
+.text-decoration-none {
+    text-decoration: none !important;
+}
+
+.footer-main a:hover {
+    color: #FFC107 !important;
+}
+.main-navbar {
+  background-color: #6B3E26; 
+}
+
+.navbar-brand,
+.nav-link {
+  color: rgb(255, 255, 255) ;
+}
+
+.banner {
+  height: 100vh;
+  background:
+    url("https://www.freepik.com/free-photo/bar-concept_2079687.htm#fromView=search&page=1&position=3&uuid=7af079ef-8e97-4ab8-b666-1dc4fa7abc69&query=coffeshop");
+    color: #fff;
+  background-size: cover;
+  background-position: center;
+  
+
+  display: flex;
+  align-items: center;
+}
+
+.produk-banner {
+            background-image: url('https://www.freepik.com/free-photo/bar-concept_2079687.htm#fromView=search&page=1&position=3&uuid=7af079ef-8e97-4ab8-b666-1dc4fa7abc69&query=coffeshop');
+            background-size: cover;
+            background-position: center;
+            height: 600px;
+        }
+        .main-navbar {
+  background-color: rgb(123, 49, 102); 
+}
+
+.navbar-brand,
+.nav-link {
+  color: rgb(255, 255, 255) ;
+}
+
+.banner {
+  height: 100vh;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("coffeeshop.jpg");
+    color: #fff;
+  background-size: cover;
+  background-position: center;
+  
+
+  display: flex;
+  align-items: center;
+}
+
+.produk-banner {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('coffeeshop.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            color: rgb(0, 0, 0)
+        }
+
+.card {
+    transition: transform 0.3s ease; 
+    border: none;
+    box-shadow: 0 4px 8px rgba(206, 114, 114, 0.1); 
+}
+
+
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card-img-top {
+    height: 250px;
+    object-fit: cover; 
+}
+
+.card-title {
+    color: rgb(123, 49, 102);
+    
+} 
+
+.btn-primary {
+    background-color: transparent; 
+    border: 1px solid #8B4513; 
+    color: #6B3E26; 
+    
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+    
+    padding: 5px 25px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #cdafd4;
+    color: #ffffff; 
+}
+
+.footer {
+    background-color: #8B4513;
+}
+
+.footer .social-icon {
+    font-size: 1.6rem;
+    color: #ffffff;
+    transition: .3s;
+
+}
+
+.footer .social-icon:hover {
+    color: #FFC107;
+}
+
+.footer-main {
+    background-color: #6B3E26; 
+}
+
+.list-unstyled {
+    padding-left: 0;
+    list-style: none;
+}
+
+.text-decoration-none {
+    text-decoration: none !important;
+}
+
+.footer-main a:hover {
+    color: #FFC107 !important;
+}
+.produk-banner, .promo-banner {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('coffeeshop.jpg');
+    background-size: cover;
+    background-position: center;
+    
+    height: 450px !important; 
+    min-height: 450px !important;
+    
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important; 
+    align-items: center !important;    
+    
+    padding: 0 !important; 
+    margin: 0 !important;
+    text-align: center !important;
+    color: #ffffff !important;
+}
+.main-color {
+    background-color: rgb(123, 49, 102) !important; 
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #ffc107 !important; 
+}
+
+.nav-link {
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #ffc107 !important;
+}
+
+
+.table th {
+    border-top: none;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+}
+
+.img-thumbnail {
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.img-thumbnail:hover {
+    transform: scale(1.05); 
+}
+
+.btn-warning {
+    border-radius: 30px;
+    font-weight: 600;
+}
+
+@media (max-width: 575.98px) {
+    .table td {
+        font-size: 0.85rem;
+    }
+}
